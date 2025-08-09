@@ -1,9 +1,9 @@
-OPENGLLIB= -lGL
+OPENGLLIB= -framework OpenGL
 GLEWLIB= -lGLEW
 GLFWLIB = -lglfw
 LIBS=$(OPENGLLIB) $(GLEWLIB) $(GLFWLIB)
-LDFLAGS=-L/usr/local/lib 
-CPPFLAGS=-I/usr/local/include
+LDFLAGS=-L/opt/homebrew/lib
+CPPFLAGS=-I/opt/homebrew/include
 
 BIN=00_glInit
 SRCS=00_glInit.cpp
